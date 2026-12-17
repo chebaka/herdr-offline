@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>HTML Picker 설치</title>
+<style>
+  body { font-family: system-ui, "Malgun Gothic", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #111827; }
+  .drag { display: inline-block; padding: 10px 18px; background: #2563eb; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  code, pre { background: #f3f4f6; padding: 2px 5px; border-radius: 4px; font-family: Consolas, monospace; }
+  pre { padding: 10px; overflow: auto; }
+  .demo { border: 1px solid #d1d5db; border-radius: 8px; padding: 16px; margin-top: 12px; }
+  .demo button { padding: 6px 12px; }
+</style>
+</head>
+<body>
+<h1>HTML Picker</h1>
+<p>페이지에서 요소를 클릭하면 선택자와 HTML, 요청 내용을 클립보드에 복사합니다. 복사한 내용을 Herdr의 에이전트 패인에 붙여넣으면 됩니다. 네트워크 요청은 하지 않습니다.</p>
+
+<h2>1. 설치</h2>
+<p>아래 버튼을 브라우저 <b>즐겨찾기 표시줄로 끌어다 놓으세요</b>. (표시줄이 안 보이면 <code>Ctrl+Shift+B</code>)</p>
+<p><a class="drag" href="__BOOKMARKLET__">HTML Picker</a></p>
+<p>끌어다 놓기가 안 되면: 즐겨찾기를 하나 새로 만들고, URL 칸에 같은 폴더의 <code>bookmarklet.txt</code> 내용을 통째로 붙여넣으세요.</p>
+
+<h2>2. 사용</h2>
+<ol>
+  <li>편집할 HTML을 브라우저로 엽니다. 파일을 더블클릭해서 연 <code>file://</code> 페이지도 됩니다.</li>
+  <li>즐겨찾기의 <b>HTML Picker</b>를 누르고, 바꿀 요소를 클릭합니다. Shift+클릭으로 최대 5개까지 고를 수 있습니다.</li>
+  <li>오른쪽 아래 창에 요청을 적고 <b>Enter</b>를 누르면 복사됩니다. (Shift+Enter는 줄바꿈, Esc는 취소)</li>
+  <li>Herdr의 에이전트 패인에 붙여넣습니다.</li>
+</ol>
+
+<h2>바로 연습해 보기</h2>
+<div class="demo" id="demo">
+  <h3 class="title">연습용 카드</h3>
+  <p class="desc">위의 HTML Picker를 누르고 이 문단이나 아래 버튼을 클릭해 보세요.</p>
+  <button class="btn primary">저장</button> <button class="btn">취소</button>
+</div>
+</body>
+</html>

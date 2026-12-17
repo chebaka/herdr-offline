@@ -46,6 +46,10 @@ cd herdr-offline
 cargo build --release --locked
 ```
 
+## 같이 들어 있는 도구
+
+- [`tools/html-picker`](tools/html-picker): 브라우저에서 HTML 요소를 클릭하면 선택자·HTML·요청문을 복사해 주는 북마클릿. 에이전트 패인에 붙여넣어 수정을 맡기는 용도. 네트워크 요청 없음.
+
 ## 확인 방법
 ```sh
 herdr --version          # ... (offline build)
